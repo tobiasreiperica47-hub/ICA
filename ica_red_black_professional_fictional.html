@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ICA — International Contracting Agency</title>
+  <meta name="description" content="ICA — Professional contracting & surveying services for students. (Fictional site created for storytelling)" />
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --card:#111111;
+      --accent:#c81d1d;
+      --muted:#bdbdbd;
+      --glass: rgba(255,255,255,0.03);
+      --max-w:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:linear-gradient(180deg,var(--bg),#060606); color:#eee; -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale; line-height:1.45;
+    }
+    .wrap{max-width:var(--max-w);margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{
+      width:64px;height:64px;border-radius:50%;
+      background:radial-gradient(circle at center, var(--accent) 0%, #770000 70%);
+      display:flex;align-items:center;justify-content:center;
+      font-weight:700;font-size:16px;color:#fff;
+      border:3px solid #fff;
+      box-shadow:0 6px 18px rgba(200,29,29,0.25);
+      position:relative;
+    }
+    .logo::after{
+      content:"ICA";
+      position:absolute;
+      font-size:14px;
+      font-weight:700;
+      letter-spacing:1px;
+      color:#fff;
+    }
+    .brand h1{margin:0;font-size:18px;letter-spacing:0.6px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+    nav a:hover{color:#fff}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-bottom:22px}
+    .hero .left{padding:24px;background:linear-gradient(180deg,var(--card),rgba(17,17,17,0.7));border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .kicker{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(200,29,29,0.12);color:var(--accent);font-weight:600;font-size:13px}
+    h2{margin:12px 0 8px;font-size:26px}
+    p.lead{color:var(--muted);margin:0 0 14px}
+    .cta{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+
+    .panel{background:var(--glass);padding:16px;border-radius:10px}
+    .card{background:linear-gradient(180deg,#0f0f0f, #0b0b0b);padding:16px;border-radius:10px}
+
+    .hero-right{padding:18px;border-radius:12px;background-image:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .stat{font-size:28px;font-weight:700}
+    .muted{color:var(--muted);font-size:13px}
+
+    section.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:22px}
+    .service{padding:16px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)}
+    .service h3{margin:0 0 8px}
+
+    .clients{margin-bottom:22px}
+    .client-list{display:flex;gap:12px;flex-wrap:wrap}
+    .client{padding:10px 14px;background:rgba(255,255,255,0.02);border-radius:8px}
+    .top-client{border:1px solid rgba(200,29,29,0.18);background:linear-gradient(90deg, rgba(200,29,29,0.04), rgba(0,0,0,0));}
+
+    .two-col{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    .case{padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)}
+
+    footer{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    a.cta:active{transform:translateY(1px)}
+
+    /* small UI touches for trust */
+    .badge{display:inline-block;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.03);font-weight:600;font-size:13px}
+    .partner-logos{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .partner{width:110px;height:34px;background:rgba(255,255,255,0.02);display:flex;align-items:center;justify-content:center;border-radius:6px;color:var(--muted);font-size:12px}
+    .faq{margin-top:12px}
+    .faq details{margin-bottom:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>ICA — International Contracting Agency</h1>
+          <div class="muted">Contracting & Student Surveying Services</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#clients">Clients</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="left card">
+          <span class="kicker">Trusted • Accredited • Transparent</span>
+          <h2>Professional contracting & campus research services</h2>
+          <p class="lead">ICA partners with universities, student unions and academic departments to deliver compliant, ethical and budget-conscious contracting, surveying and project support. We prioritise transparency, data privacy and institutional compliance in every engagement.</p>
+          <a class="cta" href="#contact">Request a Proposal</a>
+          <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+            <div class="badge">Registered UK Company</div>
+            <div class="badge">ISO 9001:2015 (Quality)</div>
+            <div class="badge">Data Protection Compliant</div>
+          </div>
+        </div>
+
+        <aside class="hero-right panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <div>
+              <div class="stat">200+</div>
+              <div class="muted">Projects Completed</div>
+            </div>
+            <div style="text-align:right">
+              <div class="muted">Active Regions</div>
+              <div style="font-weight:700">UK • US • EU • India</div>
+            </div>
+          </div>
+          <div style="margin-top:10px;color:var(--muted);font-size:13px">ICA operates as a legitimate contracting and research services provider. All client engagements follow contractual, legal and ethical guidelines. This site is a design mockup for narrative use.</div>
+        </aside>
+      </div>
+
+      <section id="services" class="services" aria-labelledby="services-heading">
+        <h3 id="services-heading" style="grid-column:1/-1;margin:0 0 6px">Our Services</h3>
+        <div class="service card">
+          <h3>Project Contracting</h3>
+          <p class="muted">End-to-end contract management: vendor selection, tendering, budget oversight and on-site logistics for student-led projects and campus events.</p>
+        </div>
+        <div class="service card">
+          <h3>Surveying & Research</h3>
+          <p class="muted">Design and execution of campus surveys, focus groups, accessibility audits, and data reporting tailored to institutional research standards.</p>
+        </div>
+        <div class="service card">
+          <h3>Compliance & Privacy</h3>
+          <p class="muted">GDPR-aligned data handling, ethical review coordination, and risk assessments to protect participants and institutions.</p>
+        </div>
+        <div class="service card">
+          <h3>Training & Workshops</h3>
+          <p class="muted">Workshops for student organizers on procurement best practices, event safety, and responsible research methods.</p>
+        </div>
+      </section>
+
+      <section id="clients" class="clients">
+        <h3 style="margin:0 0 12px">Trusted Partners & Clients</h3>
+        <div class="partner-logos">
+          <div class="partner">University of Kent</div>
+          <div class="partner">University of Kentucky</div>
+          <div class="partner">State Student Council</div>
+          <div class="partner">Campus Research Network</div>
+        </div>
+
+        <div style="margin-top:14px" class="client-list">
+          <div class="client top-client">
+            <strong>Gaurav G. Shaanbogue</strong>
+            <div class="muted" style="font-size:13px">Institutional donor & scholarship partner (public-facing role)</div>
+          </div>
+          <div class="client">Student Union — Project Grants</div>
+          <div class="client">Regional Education Trust</div>
+        </div>
+      </section>
+
+      <!-- Dedicated profile for Gaurav G. Shanbogue -->
+      <section id="gaurav" class="card" style="margin-top:18px;display:flex;gap:14px;align-items:flex-start">
+        <img src="gaurav.jpg" alt="Gaurav G. Shanbogue" style="width:220px;height:auto;border-radius:8px;border:1px solid rgba(255,255,255,0.04);object-fit:cover">
+        <div>
+          <h3>Gaurav G. Shanbogue — Featured Partner</h3>
+          <p class="muted">Gaurav G. Shanbogue’s path to the Kentucky Wildcats was anything but ordinary. While his raw talent on the court caught early attention, it was the discreet backing of the International Contract Agency (ICA) that sealed his future. Through a shadow network of scouts operating under legitimate fronts, the ICA identified his potential and quietly arranged the funding for a full scholarship under one of its philanthropic initiatives. To the world, he is simply a promising young athlete on scholarship; to the ICA, he is a carefully placed investment, a rising star whose discipline and precision mirror the qualities they value most.</p>
+        </div>
+      </section>
+
+      <section class="two-col" aria-labelledby="case-heading">
+        <div>
+          <h3 id="case-heading">Case Studies</h3>
+          <div class="case card">
+            <h4>Campus Accessibility Audit — University of Kent</h4>
+            <p class="muted">ICA conducted a mixed-methods accessibility audit covering 14 campus buildings, delivering a prioritized improvement plan, cost estimates and vendor recommendations. Outcomes: 85% of recommended changes implemented within 12 months.</p>
+          </div>
+          <div class="case card" style="margin-top:10px">
+            <h4>Student Grant Management — University of Kentucky</h4>
+            <p class="muted">Managed disbursement and reporting for a £1.2M student grant program, including vendor vetting, quarterly reporting and independent audits.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h4>Testimonials</h4>
+            <blockquote style="margin:8px 0;color:var(--muted)">"ICA delivered a robust procurement plan under tight timelines — professional and reliable." — Dr. H. Patel, University of Kent</blockquote>
+            <blockquote style="margin:8px 0;color:var(--muted)">"Their survey methodology improved our response rate and data quality significantly." — Student Union Lead, University of Kentucky</blockquote>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4>Certifications</h4>
+            <ul style="margin:8px 0;color:var(--muted);padding-left:18px">
+              <li>ISO 9001:2015 — Quality Management</li>
+              <li>Data Protection & Privacy Training (GDPR-aligned)</li>
+              <li>Chartered Institute of Procurement (Associate Member)</li>
+            </ul>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="card">
+        <h3>About ICA</h3>
+        <p class="muted">Founded to support academic initiatives, ICA specialises in procurement, campus research and program management for institutions and student organisations. We operate under clear contracts, publish annual reports for transparency, and maintain a strict code of conduct. Leadership is publicly listed and accountable — Tobias Rieper serves as Chief Executive Officer. (Tobias is listed internally as Agent 47 in archival records; this is a styled element of the brand's narrative.)</p>
+
+        <p class="muted" style="margin-top:10px">Our branding borrows a discreet, noir sensibility: precision, discretion and an insistence on flawless execution are core values. These themes are aesthetic and cultural — they influence our communications and design — but ICA remains a law-abiding consultancy that provides legitimate contracting and research services. This mockup keeps those narrative notes in the copy for atmosphere, while explicitly distancing from any illegal activity.</p>
+
+        <div style="margin-top:12px" class="faq">
+          <details>
+            <summary style="cursor:pointer;color:var(--muted)">How do you select vendors?</summary>
+            <div style="margin-top:8px;color:var(--muted)">We follow an open tendering process, evaluate based on capability, price and compliance, and keep thorough records for audit purposes.</div>
+          </details>
+          <details>
+            <summary style="cursor:pointer;color:var(--muted)">Do you handle participant data?</summary>
+            <div style="margin-top:8px;color:var(--muted)">Yes — all personal data is handled per GDPR and institutional policies; we provide data processing agreements when required.</div>
+          </details>
+          <details>
+            <summary style="cursor:pointer;color:var(--muted)">Are you a registered company?</summary>
+            <div style="margin-top:8px;color:var(--muted)">Yes — ICA is a registered contracting consultancy (registration details available on request to verified institutional partners).</div>
+          </details>
+        </div>
+      </section>
+
+      <section id="ceo-contact" class="card">
+        <h2>Direct CEO Contact</h2>
+        <p><strong>Tobias Rieper</strong> — Chief Executive Officer (Agent 47)</p>
+        <p>ICA Head Office — Bengaluru, India</p>
+        <p>Email: <a href="mailto:tobiasreiper.ica47@gmail.com">tobiasreiper.ica47@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919481953736">+91 94819 53736</a></p>
+      </section>
+
+      <section id="contact" style="margin-top:16px" class="panel">
+        <h3>Contact</h3>
+        <p class="muted">For contracting enquiries, institutional partnerships or media requests, contact our office.</p>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;margin-top:10px">
+          <div style="min-width:260px" class="card">
+            <strong>Head Office (UK)</strong>
+            <div class="muted" style="font-size:13px;margin-top:6px">ICA Consulting Ltd.<br/>Unit 4, Alder Business Park<br/>Canterbury, Kent, CT2 8AB</div>
+            <div style="margin-top:8px" class="muted">Phone: +44 20 7946 0123<br/>Email: <a href="mailto:info@ica-consult.co.uk" style="color:var(--accent);text-decoration:none">info@ica-consult.co.uk</a></div>
+         
